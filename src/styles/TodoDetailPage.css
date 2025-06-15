@@ -1,0 +1,77 @@
+.edit-todo {
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background-color: #fffdf7;
+  border: 2px solid #e0e0e0;
+  border-radius: 12px;
+  color: #264653;
+}
+
+.edit-todo__heading {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.edit-todo__form {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1.5rem;
+}
+
+.edit-todo__input {
+  padding: 0.75rem;
+  font-size: 1rem;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  width: 100%;
+}
+
+.edit-todo__checkbox-label {
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #264653;
+}
+
+.edit-todo__actions {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+}
+
+.edit-todo__button {
+  padding: 0.75rem 1.25rem;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  background-color: #2a9d8f;
+  color: white;
+}
+
+.edit-todo__button:hover {
+  background-color: #21867a;
+}
+
+.edit-todo__button--back {
+  background-color: #f4a261;
+}
+
+.edit-todo__button--back:hover {
+  background-color: #e76f51;
+}
+
+.edit-todo__button--delete {
+  background-color: #e63946;
+}
+
+.edit-todo__button--delete:hover {
+  background-color: #c92b3a;
+}

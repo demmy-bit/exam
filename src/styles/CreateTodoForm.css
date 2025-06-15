@@ -1,0 +1,53 @@
+.create-todo-form {
+  background-color: #d5ceb6;
+  border: 2px solid #264653;
+  border-radius: 12px;
+  padding: 1.5rem;
+  max-width: 500px;
+  margin: 2rem auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.create-todo__heading {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: #264653;
+}
+
+.create-todo__input {
+  padding: 0.75rem;
+  font-size: 1rem;
+  border: 2px solid #aaa;
+  border-radius: 8px;
+  background-color: #fffefb;
+}
+
+.create-todo__checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #264653;
+}
+
+.create-todo__checkbox {
+  width: 18px;
+  height: 18px;
+}
+
+.create-todo__button {
+  background-color: #2a9d8f;
+  color: white;
+  font-weight: bold;
+  border: none;
+  padding: 0.75rem 1.2rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.create-todo__button:hover {
+  background-color: #21867a;
+}

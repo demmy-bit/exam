@@ -1,0 +1,62 @@
+.todo__edit-form {
+  background-color: #d5ceb6; /* extracted from image */
+  border: 2px solid #264653;
+  border-radius: 12px;
+  padding: 1.5rem;
+  max-width: 500px;
+  margin: 2rem auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Text input */
+.todo__edit-input {
+  padding: 0.75rem;
+  font-size: 1rem;
+  border: 2px solid #aaa;
+  border-radius: 8px;
+  background-color: #fffefb;
+}
+
+/* Select dropdown */
+.todo__edit-select {
+  padding: 0.75rem;
+  font-size: 1rem;
+  border: 2px solid #aaa;
+  border-radius: 8px;
+  background-color: #fffefb;
+}
+
+/* Save button */
+.todo__edit-save-button {
+  background-color: #2a9d8f;
+  color: white;
+  font-weight: bold;
+  border: none;
+  padding: 0.75rem 1.2rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.todo__edit-save-button:hover {
+  background-color: #21867a;
+}
+
+/* Cancel button */
+.todo__edit-cancel-button {
+  background-color: #e76f51;
+  color: white;
+  font-weight: bold;
+  border: none;
+  padding: 0.75rem 1.2rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.todo__edit-cancel-button:hover {
+  background-color: #d85b3f;
+}
