@@ -2,7 +2,7 @@ import EditTodoForm from "../components/edittodoform";
 import React, { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 // import "../styles/TodoListPage.css";
-import "../styles/TodoListPage.css";
+import "../styles/Todolistpage.css";
 
 const TodoListPage = () => {
   const [todos, setTodos] = useState([]);
