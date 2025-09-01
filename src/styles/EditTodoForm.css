@@ -1,5 +1,5 @@
 .todo__edit-form {
-  background-color: #d5ceb6; /* extracted from image */
+  background-color: #d5ceb6; 
   border: 2px solid #264653;
   border-radius: 12px;
   padding: 1.5rem;
@@ -11,7 +11,6 @@
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
 }
 
-/* Text input */
 .todo__edit-input {
   padding: 0.75rem;
   font-size: 1rem;
@@ -20,7 +19,7 @@
   background-color: #fffefb;
 }
 
-/* Select dropdown */
+
 .todo__edit-select {
   padding: 0.75rem;
   font-size: 1rem;
@@ -29,7 +28,7 @@
   background-color: #fffefb;
 }
 
-/* Save button */
+
 .todo__edit-save-button {
   background-color: #2a9d8f;
   color: white;
@@ -45,7 +44,7 @@
   background-color: #21867a;
 }
 
-/* Cancel button */
+
 .todo__edit-cancel-button {
   background-color: #e76f51;
   color: white;
