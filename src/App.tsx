@@ -4,7 +4,7 @@ import { Routes, Route } from 'react-router-dom';
 import TodoListPage from './pages/todolistpage';
 import TodoDetailPage from './pages/TodoDetailPage';
 import NotFoundPage from './pages/notfoundpage';
-import NewTodoPage from "./pages/createtodo";
+import NewTodoPage from "./pages/CreateTodoPage";
 
 const BrokenPage = () => {
   throw new Error('Intentional Error!');
